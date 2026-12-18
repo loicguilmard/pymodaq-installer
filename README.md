@@ -6,7 +6,7 @@ Automatic installation scripts for [PyMoDAQ](https://pymodaq.cnrs.fr/) on Window
 With a single command, they:
 
 1. create an isolated Python environment (**conda** if it is installed, otherwise **venv**);
-2. install (or update) the latest version of `pymodaq` with the PySide6 Qt backend (`pymodaq\[pyside6]`);
+2. install (or update) the latest version of `pymodaq` with the PySide6 Qt backend (`pymodaq[pyside6]`);
 3. create a **PyMoDAQ** icon on the Desktop and in the applications menu, which launches PyMoDAQ in this environment, with no manual activation.
 
 ## Contents
@@ -125,14 +125,14 @@ The modules can also be launched from the environment:
 
 ```bash
 # Linux
-~/PyMoDAQ/venv/bin/pymodaq
-~/PyMoDAQ/venv/bin/python -m pymodaq.dashboard
+~/PyMoDAQ/PmD-auto-install/bin/pymodaq
+~/PyMoDAQ/PmD-auto-install/bin/python -m pymodaq.dashboard
 ```
 
 ```bat
 :: Windows
-%USERPROFILE%\PyMoDAQ\venv\Scripts\pymodaq.exe
-%USERPROFILE%\PyMoDAQ\venv\Scripts\python.exe -m pymodaq.dashboard
+%USERPROFILE%\PyMoDAQ\PmD-auto-install\Scripts\pymodaq.exe
+%USERPROFILE%\PyMoDAQ\PmD-auto-install\Scripts\python.exe -m pymodaq.dashboard
 ```
 
 Instrument plugins are installed with the plugin manager (`python -m pymodaq_plugin_manager.manager`) or with `pip` in the same environment.
