@@ -100,7 +100,7 @@ elseif (Test-Path $VenvPy) {
 elseif ($CondaExe) {
     Step "Conda trouvé ($CondaExe) : création de l'environnement conda (Python $CondaPython) dans $Venv"
     Disable-CondaUpdateNotice $CondaExe
-    & $CondaExe create -y -p $Venv "python=$CondaPython" pip -c conda-forge --override-channels
+    & $CondaExe create -y -n $Venv -p $Venv "python=$CondaPython" pip -c conda-forge --override-channels
     if ($LASTEXITCODE -ne 0) { throw "Échec de la création de l'environnement conda." }
     $Py = $EnvPy
 }
